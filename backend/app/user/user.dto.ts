@@ -6,5 +6,9 @@ export interface IUser extends baseSchema {
   password : string ;
   role : "User" | "Admin"
   walletBalance : number ;
+}
 
+export interface IJwtPayload {
+  _id: any;
+  role: string;
 }
